@@ -1,6 +1,6 @@
 # Hey, I'm Elias 👋
 
-Self-taught developer. I built [Shokunin](https://github.com/EliasOulkadi/shokunin): an AI engineering ecosystem with multi-strategy memory (vector + BM25 + temporal search). 62 skills. 9 MCP tools. Also built [Cyberian](https://cyberian.online): an API security scanner with AI-powered vulnerability detection.
+Self-taught developer. I built [Shokunin](https://github.com/EliasOulkadi/shokunin): an AI engineering ecosystem with multi-strategy memory (vector + BM25 + temporal search). 62 skills. 9 MCP tools.
 
 [![Shokunin CI](https://github.com/EliasOulkadi/shokunin/actions/workflows/ci.yml/badge.svg)](https://github.com/EliasOulkadi/shokunin/actions/workflows/ci.yml)
 
